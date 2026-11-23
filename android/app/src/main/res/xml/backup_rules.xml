@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Back up settings and cloned voices; skip generated audio (large, re-creatable). -->
+    <exclude domain="file" path="clips/" />
+</full-backup-content>
